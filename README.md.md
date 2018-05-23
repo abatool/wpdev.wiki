@@ -1,4 +1,3 @@
-
 # wpdev
 A shellscript to create and manage an ubiqitous wordpress development environment.
 
